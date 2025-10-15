@@ -7,6 +7,9 @@ query Input {
     }
   }
   discount {
+    metafield(namespace: "$app:special-discount", key: "function-configuration") {
+      jsonValue
+    }
     discountClasses
   }
 }
