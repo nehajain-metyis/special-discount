@@ -66,11 +66,11 @@ function DiscountSettingsApp() {
 
   return (
     <FunctionSettings onSave={handleSave}>
-      <Heading>Discount Settings</Heading>
+      <Section></Section>
       <Section>
         <BlockStack gap="400">
           <NumberField
-            label="Percent Off"
+            label="Percentage"
             value={percent}
             onChange={v => setPercent(Number(v))}
             min={1}

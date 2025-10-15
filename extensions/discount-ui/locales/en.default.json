@@ -1,7 +1,7 @@
 {
-  "name": "[Example] Discount UI extension",
-  "description": "Discount UI extension",
-  "title": "Discount that applies to product, order and shipping",
+  "name": "Special Discount Extension",
+  "description": "Special Discount Extension",
+  "title": "Discount that applies to Order Total",
   "loading": "Loading...",
   "percentage": {
     "Product": "Product discount",
